@@ -54,7 +54,7 @@
 25. [windows系统开发环境配置](/888/8-025.md)
 26. [hysteria代理协议](/888/8-026.md)
 27. [github page部署](/888/8-027.md)
-28. [VLESS＋XHTTP H3＋BBR代理方案](/888/8-028.md)
+28. [基于xray的VLESS＋XHTTP H3＋BBR代理方案](/888/8-028.md)
 29. [mihomo](/888/8-029.md)
 
 
